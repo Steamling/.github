@@ -43,7 +43,7 @@ for other handhelds is being brought up.
 | **A stable base** | A tested snapshot of Arch Linux ARM that only moves forward with a Steamling release |
 | **More than Steam** | Epic, GOG and Amazon games through Heroic, emulation through ES-DE, Android apps through Waydroid, and a KDE desktop |
 
-<img src="assets/headers/devices.png" alt="The steamling seen from behind, looking over a shelf of handhelds" width="100%">
+<img src="assets/headers/devices.png" alt="The steamling pointing excitedly at a shelf of handhelds" width="100%">
 
 ## Supported devices
 
