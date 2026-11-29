@@ -29,6 +29,8 @@ Proton and the FEX x86 emulator, and keeps a complete Arch Linux ARM system unde
 use. Steamling is in early development: the Retroid Pocket 6 is its reference device, and support
 for other handhelds is being brought up.
 
+<img src="assets/headers/governor.png" alt="The steamling peeking up at a panel of sliders and switches" width="100%">
+
 ## Features
 
 | | |
@@ -40,6 +42,8 @@ for other handhelds is being brought up.
 | **Updates over the air** | Signed system updates from Steamling's package repository, installed from game mode, with a snapshot taken before every one |
 | **A stable base** | A tested snapshot of Arch Linux ARM that only moves forward with a Steamling release |
 | **More than Steam** | Epic, GOG and Amazon games through Heroic, emulation through ES-DE, Android apps through Waydroid, and a KDE desktop |
+
+<img src="assets/headers/devices.png" alt="The steamling seen from behind, looking over a shelf of handhelds" width="100%">
 
 ## Supported devices
 
@@ -57,6 +61,8 @@ An untested port has full device support in place but hasn't yet been confirmed 
 [Supported devices](https://github.com/Steamling/steamling/blob/main/docs/devices.md) has the
 details, and how to help test one.
 
+<img src="assets/headers/updating.png" alt="The steamling carrying an update parcel beside circling update arrows" width="100%">
+
 ## Releases and updates
 
 Each release is published as an SD card image, with release notes on
@@ -67,6 +73,8 @@ the [installation guide](https://github.com/Steamling/steamling/blob/main/docs/i
 Once installed, Steamling keeps itself current: updates arrive from the package repository and
 install from **Governor → System**, so a new release never needs a reflash. If an update causes
 a problem, it can be rolled back with one button.
+
+<img src="assets/headers/building.png" alt="The steamling in a hard hat with a wrench, beside gears and packages" width="100%">
 
 ## Under the hood
 
@@ -80,6 +88,8 @@ a problem, it can be rolled back with one button.
 | Base system | [Arch Linux ARM](https://archlinuxarm.org/), as a frozen snapshot |
 | Bootloader | [OpenABL](https://github.com/OpenHandheldCollective/OpenABL) |
 
+<img src="assets/headers/packages.png" alt="The steamling sending parcels down a conveyor to a handheld" width="100%">
+
 ## Repositories
 
 | Repository | Purpose |
@@ -87,6 +97,8 @@ a problem, it can be rolled back with one button.
 | [steamling](https://github.com/Steamling/steamling) | The operating system: build system, kernel, packages, device support and documentation |
 | [packages](https://github.com/Steamling/packages) | The signed package repository installed systems update from |
 | [base](https://github.com/Steamling/base) | The frozen Arch Linux ARM snapshot every build and installed system uses |
+
+<img src="assets/headers/troubleshooting.png" alt="The steamling studying a bug through a magnifying glass" width="100%">
 
 ## Contributing
 
