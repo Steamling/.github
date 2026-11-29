@@ -61,7 +61,7 @@ An untested port has full device support in place but hasn't yet been confirmed 
 [Supported devices](https://github.com/Steamling/steamling/blob/main/docs/devices.md) has the
 details, and how to help test one.
 
-<img src="assets/headers/updating.png" alt="The steamling carrying an update parcel beside circling update arrows" width="100%">
+<img src="assets/headers/updating.png" alt="The steamling reaching up to catch an update parcel floating down on a parachute" width="100%">
 
 ## Releases and updates
 
