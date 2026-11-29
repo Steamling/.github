@@ -74,7 +74,7 @@ Once installed, Steamling keeps itself current: updates arrive from the package 
 install from **Governor → System**, so a new release never needs a reflash. If an update causes
 a problem, it can be rolled back with one button.
 
-<img src="assets/headers/building.png" alt="The steamling in a hard hat with a wrench, beside gears and packages" width="100%">
+<img src="assets/headers/building.png" alt="The steamling in a yellow hard hat holding a wrench, beside gears and packages" width="100%">
 
 ## Under the hood
 
