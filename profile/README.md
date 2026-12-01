@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sourceforge.net/projects/steamling/files/latest/download"><b>Download</b></a> ·
+  <a href="https://github.com/Steamling/steamling/releases/latest"><b>Download</b></a> ·
   <a href="https://github.com/Steamling/steamling/blob/main/docs/install.md"><b>Installation</b></a> ·
   <a href="https://github.com/Steamling/steamling/blob/main/docs/README.md"><b>Documentation</b></a> ·
   <a href="https://github.com/Steamling/steamling/releases"><b>Release notes</b></a> ·
@@ -26,8 +26,9 @@
 Steamling OS is a free, open-source operating system for handheld gaming devices built on
 Qualcomm Snapdragon chips. It starts straight into Steam's gaming mode, runs Windows games through
 Proton and the FEX x86 emulator, and keeps a complete Arch Linux ARM system underneath for desktop
-use. Steamling is in early development: the Retroid Pocket 6 is its reference device, and support
-for other handhelds is being brought up.
+use. Release 0.1.2 "Hatchling" is its first full release, with a ready-made image for every chip
+it supports: the Retroid Pocket 6 is the reference device, and every other handheld has a test
+build to try.
 
 <img src="assets/headers/governor.png" alt="The steamling peeking up at a panel of sliders and switches" width="100%">
 
@@ -47,18 +48,18 @@ for other handhelds is being brought up.
 
 ## Supported devices
 
-| Platform | Devices | Status |
-| --- | --- | --- |
-| Snapdragon 8 Gen 2 (SM8550) | Retroid Pocket 6 | **Reference device** |
-| Snapdragon 8 Gen 2 (SM8550) | Retroid Pocket Nova, AYN Odin 2, Odin 2 Mini, Odin 2 Portal, AYN Thor, AYANEO Pocket ACE, DMG, DS, EVO and S | Untested port |
-| Snapdragon 865 (SM8250) | Retroid Pocket 5, Flip 2, Mini and Mini V2, AYN Thor Lite, MANGMI Air Y Pro and Pocket Max, AYANEO Pocket MICRO 2 | Untested port |
-| Snapdragon 8 Gen 3 (SM8650) | AYANEO Pocket S2, KONKR Pocket FIT | Untested port |
-| Snapdragon 8 Elite (SM8750) | AYN Odin 3, KONKR Pocket FIT Elite | Untested port |
+| Platform | Devices | Status | Image |
+| --- | --- | --- | --- |
+| Snapdragon 8 Gen 2 (SM8550) | **Retroid Pocket 6** (and TOP-DPAD), Retroid Pocket Nova, AYN Odin 2, Odin 2 Mini, Odin 2 Portal, AYN Thor, AYANEO Pocket ACE, DMG, DS, EVO and S | ⭐ **Reference device:** the Retroid Pocket 6. 🧪 The rest are test builds | **[Download](https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8550-0.1.2-20261129-sd.img.xz/download)** |
+| Snapdragon 865 (SM8250) | Retroid Pocket 5, Flip 2, Mini and Mini V2, AYN Thor Lite, MANGMI Air Y Pro and Pocket Max, AYANEO Pocket MICRO 2 | 🧪 Test builds | **[Download](https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8250-0.1.2-20261130-sd.img.xz/download)** |
+| Snapdragon 8 Gen 3 (SM8650) | AYANEO Pocket S2, KONKR Pocket FIT | 🧪 Test builds | **[Download](https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8650-0.1.2-20261201-sd.img.xz/download)** |
+| Snapdragon 8 Elite (SM8750) | AYN Odin 3, Odin 3 Portal, KONKR Pocket FIT Elite | 🧪 Test builds | **[Download](https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8750-0.1.2-20261201-sd.img.xz/download)** |
 
-Release images are published for the Snapdragon 8 Gen 2 family; the other families can be
-[built from source](https://github.com/Steamling/steamling/blob/main/docs/building/README.md).
-An untested port has full device support in place but hasn't yet been confirmed on hardware.
-[Supported devices](https://github.com/Steamling/steamling/blob/main/docs/devices.md) has the
+One image covers every handheld on its chip and picks the right settings for yours when it
+boots. Checksums and release notes are on the [latest release](https://github.com/Steamling/steamling/releases/latest), and every family can
+also be [built from source](https://github.com/Steamling/steamling/blob/main/docs/building/README.md).
+A test build has full device support and a published image, but nobody has reported back on it
+yet. [Supported devices](https://github.com/Steamling/steamling/blob/main/docs/devices.md) has the
 details, and how to help test one.
 
 <img src="assets/headers/updating.png" alt="The steamling reaching up to catch an update parcel floating down on a parachute" width="100%">
@@ -103,7 +104,7 @@ a problem, it can be rolled back with one button.
 ## Contributing
 
 Bug reports, device testing and fixes are all welcome. The most useful help right now is trying
-Steamling on one of the untested devices and reporting what works. See
+one of the test builds and reporting what works. See
 [CONTRIBUTING.md](https://github.com/Steamling/steamling/blob/main/CONTRIBUTING.md) for how to
 build, test on a device and submit a change.
 
