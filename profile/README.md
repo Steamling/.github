@@ -24,9 +24,10 @@
 ---
 
 Steamling OS is a free, open-source operating system for handheld gaming devices built on
-Qualcomm Snapdragon chips. It starts straight into Steam's gaming mode, runs Windows games through
-Proton and the FEX x86 emulator, and keeps a complete Arch Linux ARM system underneath for desktop
-use. Release 0.1.2 "Hatchling" is its first full release, with a ready-made image for every chip
+Qualcomm Snapdragon chips. Turn the handheld on and you land in Steam's game mode, the same one
+the Steam Deck uses. Windows games run too, through Proton (Valve's tool for running Windows games
+on Linux) and FEX (which lets the handheld's ARM chip run games made for PC chips). Underneath
+there's a complete Linux system (Arch Linux ARM), with a desktop for when you want one. Release 0.1.2 "Hatchling" is its first full release, with a ready-made image for every chip
 it supports: the Retroid Pocket 6 is the reference device, and every other handheld has a test
 build to try.
 
@@ -36,12 +37,12 @@ build to try.
 
 | | |
 | --- | --- |
-| **Game mode** | Steam's controller-first interface running on gamescope, the same session a Steam Deck uses |
-| **Windows games on ARM** | Proton and FEX together, set up for each game automatically |
-| **Tuned for each chip** | Steamling's own kernel, the Turnip Vulkan driver, a gaming CPU scheduler and fan control, configured per device family |
-| **Governor** | A Quick Access Menu panel for per-game settings, performance, controls, display calibration and system management |
-| **Updates over the air** | Signed system updates from Steamling's package repository, installed from game mode, with a snapshot taken before every one |
-| **A stable base** | A tested snapshot of Arch Linux ARM that only moves forward with a Steamling release |
+| **Game mode** | Steam's controller-friendly screens and menus, the same as on a Steam Deck |
+| **Windows games** | Proton and FEX together, set up for each game automatically |
+| **Tuned for each chip** | Steamling's own system core, graphics drivers, and processor and fan settings, set up for each family of handhelds |
+| **Governor** | Steamling's own menu inside Steam, for per-game settings, performance, controls, screen calibration and updates |
+| **Updates over the internet** | Updates install from game mode, and a copy of the system is saved before each one so a bad update can be undone with one button |
+| **Steady updates** | A fixed, tested set of Arch Linux ARM packages that only changes with a Steamling release, so a working handheld stays working |
 | **More than Steam** | Epic, GOG and Amazon games through Heroic, emulation through ES-DE, Android apps through Waydroid, and a KDE desktop |
 
 <img src="assets/headers/devices.png" alt="The steamling pointing excitedly at a shelf of handhelds" width="100%">
@@ -66,14 +67,16 @@ details, and how to help test one.
 
 ## Releases and updates
 
-Each release is published as an SD card image, with release notes on
+Each release is an SD card image (one file you write onto a microSD card), with release notes on
 [GitHub](https://github.com/Steamling/steamling/releases). Installing Steamling replaces the
-handheld's bootloader with [OpenABL](https://github.com/OpenHandheldCollective/OpenABL), so read
-the [installation guide](https://github.com/Steamling/steamling/blob/main/docs/install.md) first.
+handheld's bootloader, the small program that decides what starts when you turn it on, with
+[OpenABL](https://github.com/OpenHandheldCollective/OpenABL), which can start Android or
+Steamling. Read the [installation guide](https://github.com/Steamling/steamling/blob/main/docs/install.md)
+first.
 
-Once installed, Steamling keeps itself current: updates arrive from the package repository and
-install from **Governor → System**, so a new release never needs a reflash. If an update causes
-a problem, it can be rolled back with one button.
+Once installed, Steamling keeps itself up to date: updates install from **Governor → System**, so
+you never have to write a new card for a new release. If an update causes a problem, it can be
+undone with one button.
 
 <img src="assets/headers/building.png" alt="The steamling in a yellow hard hat holding a wrench, beside gears and packages" width="100%">
 
