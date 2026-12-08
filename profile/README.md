@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>A handheld gaming operating system for Qualcomm Snapdragon devices.</b><br>
+  <b>A handheld gaming operating system for the Retroid Pocket 6.</b><br>
   Steam's gaming mode, Windows games through Proton, and a full Linux desktop, built for ARM.
 </p>
 
@@ -23,13 +23,12 @@
 
 ---
 
-Steamling OS is a free, open-source operating system for handheld gaming devices built on
-Qualcomm Snapdragon chips. Turn the handheld on and you land in Steam's game mode, the same one
+Steamling OS is a free, open-source operating system for the Retroid Pocket 6, Retroid's
+Snapdragon 8 Gen 2 handheld. Turn it on and you land in Steam's game mode, the same one
 the Steam Deck uses. Windows games run too, through Proton (Valve's tool for running Windows games
 on Linux) and FEX (which lets the handheld's ARM chip run games made for PC chips). Underneath
-there's a complete Linux system (Arch Linux ARM), with a desktop for when you want one. Release 0.1.2 "Hatchling" is its first full release, with a ready-made image for every chip
-it supports: the Retroid Pocket 6 is the reference device, and every other handheld has a test
-build to try.
+there's a complete Linux system (Arch Linux ARM), with a desktop for when you want one. Release 0.1.2 "Hatchling" is its first full release. The Retroid Pocket Nova runs the same
+image as a test build.
 
 <img src="assets/headers/governor.png" alt="The steamling peeking up at a panel of sliders and switches" width="100%">
 
@@ -39,7 +38,7 @@ build to try.
 | --- | --- |
 | **Game mode** | Steam's controller-friendly screens and menus, the same as on a Steam Deck |
 | **Windows games** | Proton and FEX together, set up for each game automatically |
-| **Tuned for each chip** | Steamling's own system core, graphics drivers, and processor and fan settings, set up for each family of handhelds |
+| **Tuned for the RP6** | Steamling's own system core, graphics drivers, and processor and fan settings, set up for the Retroid Pocket 6's Snapdragon 8 Gen 2 |
 | **Governor** | Steamling's own menu inside Steam, for per-game settings, performance, controls, screen calibration and updates |
 | **Updates over the internet** | Updates install from game mode, and a copy of the system is saved before each one so a bad update can be undone with one button |
 | **Steady updates** | A fixed, tested set of Arch Linux ARM packages that only changes with a Steamling release, so a working handheld stays working |
@@ -49,19 +48,17 @@ build to try.
 
 ## Supported devices
 
-| Platform | Devices | Status | Image |
-| --- | --- | --- | --- |
-| Snapdragon 8 Gen 2 (SM8550) | **Retroid Pocket 6** (and TOP-DPAD), Retroid Pocket Nova, AYN Odin 2, Odin 2 Mini, Odin 2 Portal, AYN Thor, AYANEO Pocket ACE, DMG, DS, EVO and S | ⭐ **Reference device:** the Retroid Pocket 6. 🧪 The rest are test builds | **[Download](https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8550-0.1.2-20261129-sd.img.xz/download)** |
-| Snapdragon 865 (SM8250) | Retroid Pocket 5, Flip 2, Mini and Mini V2, AYN Thor Lite, MANGMI Air Y Pro and Pocket Max, AYANEO Pocket MICRO 2 | 🧪 Test builds | **[Download](https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8250-0.1.2-20261130-sd.img.xz/download)** |
-| Snapdragon 8 Gen 3 (SM8650) | AYANEO Pocket S2, KONKR Pocket FIT | 🧪 Test builds | **[Download](https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8650-0.1.2-20261201-sd.img.xz/download)** |
-| Snapdragon 8 Elite (SM8750) | AYN Odin 3, Odin 3 Portal, KONKR Pocket FIT Elite | 🧪 Test builds | **[Download](https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8750-0.1.2-20261201-sd.img.xz/download)** |
+| Handheld | Status | Image |
+| --- | --- | --- |
+| **Retroid Pocket 6** (and TOP-DPAD) | ⭐ **Reference device** | **[Download](https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8550-0.1.2-20261129-sd.img.xz/download)** |
+| Retroid Pocket Nova | 🧪 Test build | Same image |
 
-One image covers every handheld on its chip and picks the right settings for yours when it
-boots. Checksums and release notes are on the [latest release](https://github.com/Steamling/steamling/releases/latest), and every family can
-also be [built from source](https://github.com/Steamling/steamling/blob/main/docs/building/README.md).
-A test build has full device support and a published image, but nobody has reported back on it
-yet. [Supported devices](https://github.com/Steamling/steamling/blob/main/docs/devices.md) has the
-details, and how to help test one.
+The image picks the right settings for each when it boots. Checksums and release notes are on the
+[latest release](https://github.com/Steamling/steamling/releases/latest), and it can also be
+[built from source](https://github.com/Steamling/steamling/blob/main/docs/building/README.md).
+The Nova is a test build: it has device support and a published image, but nobody has reported
+back on it yet. [Supported devices](https://github.com/Steamling/steamling/blob/main/docs/devices.md)
+has the details, and how to help test it.
 
 <img src="assets/headers/updating.png" alt="The steamling reaching up to catch an update parcel floating down on a parachute" width="100%">
 
@@ -107,7 +104,7 @@ undone with one button.
 ## Contributing
 
 Bug reports, device testing and fixes are all welcome. The most useful help right now is trying
-one of the test builds and reporting what works. See
+Steamling on a Retroid Pocket Nova and reporting what works. See
 [CONTRIBUTING.md](https://github.com/Steamling/steamling/blob/main/CONTRIBUTING.md) for how to
 build, test on a device and submit a change.
 
