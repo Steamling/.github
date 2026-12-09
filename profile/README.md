@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/steamling-social.png" alt="Steamling OS: a little red dragon absorbed in his handheld, beside the steamling wordmark" width="760">
+  <img src="assets/steamling-social.png" alt="Steamling: a little red dragon absorbed in his handheld, beside the steamling wordmark" width="760">
 </p>
 
 <p align="center">
@@ -23,12 +23,12 @@
 
 ---
 
-Steamling OS is a free, open-source operating system for the Retroid Pocket 6, Retroid's
+Steamling is a free, open-source operating system for the Retroid Pocket 6, Retroid's
 Snapdragon 8 Gen 2 handheld. Turn it on and you land in Steam's game mode, the same one
 the Steam Deck uses. Windows games run too, through Proton (Valve's tool for running Windows games
 on Linux) and FEX (which lets the handheld's ARM chip run games made for PC chips). Underneath
-there's a complete Linux system (Arch Linux ARM), with a desktop for when you want one. Release 0.1.2 "Hatchling" is its first full release. The Retroid Pocket Nova runs the same
-image as a test build.
+there's a complete Linux system (Arch Linux ARM), with a desktop for when you want one. The
+Retroid Pocket Nova is supported too, as a test build.
 
 <img src="assets/headers/governor.png" alt="The steamling peeking up at a panel of sliders and switches" width="100%">
 
