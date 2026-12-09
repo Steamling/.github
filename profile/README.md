@@ -45,7 +45,7 @@ Retroid Pocket Nova is supported too, as a test build.
 | **Steady updates** | A fixed, tested set of Arch Linux ARM packages that only changes with a Steamling release, so a working handheld stays working |
 | **More than Steam** | Epic, GOG and Amazon games through Heroic, emulation through ES-DE, Android apps through Waydroid, and a KDE desktop |
 
-<img src="assets/headers/devices.png" alt="The steamling pointing excitedly at a shelf of handhelds" width="100%">
+<img src="assets/headers/devices.png" alt="The steamling cheering beside his Retroid Pocket 6, docked and playing on a TV" width="100%">
 
 ## Supported devices
 
