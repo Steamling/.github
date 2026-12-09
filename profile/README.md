@@ -39,6 +39,7 @@ Retroid Pocket Nova is supported too, as a test build.
 | **Game mode** | Steam's controller-friendly screens and menus, the same as on a Steam Deck |
 | **Windows games** | Proton and FEX together, set up for each game automatically |
 | **Tuned for the RP6** | Steamling's own system core, graphics drivers, and processor and fan settings, set up for the Retroid Pocket 6's Snapdragon 8 Gen 2 |
+| **FSR 4 for DLSS games** | A game's DLSS setting runs FSR 4, FSR 3 or Snapdragon GSR 2 on the handheld's GPU instead, picked per game in Governor |
 | **Governor** | Steamling's own menu inside Steam, for per-game settings, performance, controls, screen calibration and updates |
 | **Updates over the internet** | Updates install from game mode, and a copy of the system is saved before each one so a bad update can be undone with one button |
 | **Steady updates** | A fixed, tested set of Arch Linux ARM packages that only changes with a Steamling release, so a working handheld stays working |
@@ -99,6 +100,7 @@ undone with one button.
 | Session | Steam for ARM on [gamescope](https://github.com/ValveSoftware/gamescope) |
 | Compatibility | [Proton](https://github.com/ValveSoftware/Proton) and [FEX-Emu](https://github.com/FEX-Emu/FEX) |
 | Graphics | [Mesa](https://www.mesa3d.org/): Turnip (Vulkan) and freedreno (OpenGL) |
+| Upscaling | [NeuralScale](https://github.com/Steamling/neuralscale), from Winlator-NeuralScale |
 | Kernel | Linux, with Steamling's handheld patches built on [ROCKNIX](https://github.com/ROCKNIX/distribution) and [armada](https://github.com/armada-os/armada) |
 | Desktop | [KDE Plasma Mobile](https://plasma-mobile.org/) |
 | Base system | [Arch Linux ARM](https://archlinuxarm.org/), as a frozen snapshot |
@@ -113,6 +115,7 @@ undone with one button.
 | [steamling](https://github.com/Steamling/steamling) | The operating system: build system, kernel, packages, device support and documentation |
 | [packages](https://github.com/Steamling/packages) | The signed package repository installed systems update from |
 | [base](https://github.com/Steamling/base) | The frozen Arch Linux ARM snapshot every build and installed system uses |
+| [neuralscale](https://github.com/Steamling/neuralscale) | The upscaler behind Governor's NeuralScale tab, Steamling's Linux port of Winlator-NeuralScale |
 
 <img src="assets/headers/troubleshooting.png" alt="The steamling studying a bug through a magnifying glass" width="100%">
 
