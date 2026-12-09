@@ -48,17 +48,32 @@ image as a test build.
 
 ## Supported devices
 
-| Handheld | Status | Image |
-| --- | --- | --- |
-| **Retroid Pocket 6** (and TOP-DPAD) | ⭐ **Reference device** | **[Download](https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8550-0.1.2-20261129-sd.img.xz/download)** |
-| Retroid Pocket Nova | 🧪 Test build | Same image |
+<table>
+  <tr>
+    <th align="left">Handheld</th>
+    <th align="left">Status</th>
+    <th align="center">Download (0.1.2)</th>
+  </tr>
+  <tr>
+    <td><b>Retroid Pocket 6</b><br><sub>and the RP6 TOP-DPAD</sub></td>
+    <td>⭐ <b>Reference device</b><br><sub>Game mode and desktop mode both work</sub></td>
+    <td align="center"><a href="https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8550-0.1.2-20261129-sd.img.xz/download"><img alt="Download from SourceForge" src="https://img.shields.io/badge/Download-SourceForge-FF6600?style=for-the-badge&logo=sourceforge&logoColor=white"></a><br><a href="https://sourceforge.net/projects/steamling/files/0.1.2/"><img alt="All files and mirrors" src="https://img.shields.io/badge/Mirrors_%26_checksum-SourceForge-555?style=flat-square&logo=sourceforge&logoColor=white"></a> <a href="https://github.com/Steamling/steamling/releases/latest"><img alt="Release notes on GitHub" src="https://img.shields.io/badge/Release_notes-GitHub-24292F?style=flat-square&logo=github&logoColor=white"></a></td>
+  </tr>
+  <tr>
+    <td><b>Retroid Pocket Nova</b></td>
+    <td>🧪 <b>Test build</b><br><sub>Ready to try, and we'd love your report</sub></td>
+    <td align="center"><a href="https://sourceforge.net/projects/steamling/files/0.1.2/steamling-sm8550-0.1.2-20261129-sd.img.xz/download"><img alt="Download from SourceForge" src="https://img.shields.io/badge/Download-SourceForge-FF6600?style=for-the-badge&logo=sourceforge&logoColor=white"></a><br><a href="https://sourceforge.net/projects/steamling/files/0.1.2/"><img alt="All files and mirrors" src="https://img.shields.io/badge/Mirrors_%26_checksum-SourceForge-555?style=flat-square&logo=sourceforge&logoColor=white"></a> <a href="https://github.com/Steamling/steamling/releases/latest"><img alt="Release notes on GitHub" src="https://img.shields.io/badge/Release_notes-GitHub-24292F?style=flat-square&logo=github&logoColor=white"></a></td>
+  </tr>
+</table>
 
-The image picks the right settings for each when it boots. Checksums and release notes are on the
-[latest release](https://github.com/Steamling/steamling/releases/latest), and it can also be
-[built from source](https://github.com/Steamling/steamling/blob/main/docs/building/README.md).
-The Nova is a test build: it has device support and a published image, but nobody has reported
-back on it yet. [Supported devices](https://github.com/Steamling/steamling/blob/main/docs/devices.md)
-has the details, and how to help test it.
+Each handheld gets its own settings automatically the first time it boots, so just grab the
+download for yours. The big orange button downloads the SD card image; **Mirrors & checksum** has
+other mirrors and the file's sha256, and **Release notes** says what's new. You can also
+[build it yourself](https://github.com/Steamling/steamling/blob/main/docs/building/README.md).
+
+The Nova is a test build: the image is ready and should start, but nobody has told us yet how
+Steamling runs on it. [Supported devices](https://github.com/Steamling/steamling/blob/main/docs/devices.md)
+explains what to report if you own one.
 
 <img src="assets/headers/updating.png" alt="The steamling reaching up to catch an update parcel floating down on a parachute" width="100%">
 
