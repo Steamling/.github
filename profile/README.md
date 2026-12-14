@@ -106,6 +106,26 @@ undone with one button.
 | Base system | [Arch Linux ARM](https://archlinuxarm.org/), as a frozen snapshot |
 | Bootloader | [OpenABL](https://github.com/OpenHandheldCollective/OpenABL) |
 
+<img src="assets/headers/docs.png" alt="The steamling sitting with an open book in his lap" width="100%">
+
+## Documentation
+
+| Guide | What it covers |
+| --- | --- |
+| [Supported devices](https://github.com/Steamling/steamling/blob/main/docs/devices.md) | The RP6 and Nova, docking, the gyro, the NPU, and how to help test the Nova |
+| [Install guide](https://github.com/Steamling/steamling/blob/main/docs/install.md) | Putting Steamling on an SD card, and the first start |
+| [Install to internal storage](https://github.com/Steamling/steamling/blob/main/docs/install-to-internal.md) | Faster loading, uninstalling, and going back to Android |
+| [Governor](https://github.com/Steamling/steamling/blob/main/docs/governor.md) | Steamling's menu in Steam |
+| [NPU runtime](https://github.com/Steamling/steamling/blob/main/docs/npu.md) | Fetching Qualcomm's NPU runtime, for FSR 4 Lite on the NPU |
+| [Emulation](https://github.com/Steamling/steamling/blob/main/docs/emulation-setup.md) | Playing older consoles' games with ES-DE |
+| [Heroic Games Launcher](https://github.com/Steamling/steamling/blob/main/docs/heroic.md) | Epic, GOG and Amazon games |
+| [Android apps](https://github.com/Steamling/steamling/blob/main/docs/waydroid.md) | Running Android apps with Waydroid |
+| [Updating Steamling](https://github.com/Steamling/steamling/blob/main/docs/updating.md) | System updates, and what they cover |
+| [Snapshots and rollback](https://github.com/Steamling/steamling/blob/main/docs/snapshots.md) | Undoing an update that broke something |
+| [Recovering the bootloader](https://github.com/Steamling/steamling/blob/main/docs/recovering-the-bootloader.md) | Putting OpenABL 1.2 back on a handheld that updated to 1.3 and stopped starting Steamling |
+| [Known issues](https://github.com/Steamling/steamling/blob/main/docs/known-issues.md) | What doesn't work yet |
+| [Building Steamling](https://github.com/Steamling/steamling/blob/main/docs/building/README.md) | Building the system yourself, from nothing to an SD card image |
+
 <img src="assets/headers/packages.png" alt="The steamling sending parcels down a conveyor to a handheld" width="100%">
 
 ## Repositories
